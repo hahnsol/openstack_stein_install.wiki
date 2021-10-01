@@ -1,1 +1,1 @@
-Welcome to the openstack_stein_install wiki!
+오른쪽 사이드의 네비를 클릭하셔서 순서대로 확인하실 수 있습니다.
